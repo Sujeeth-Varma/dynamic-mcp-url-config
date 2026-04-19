@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: demo
+server:
+  port: 8081
+openweatherapikey: ${OPEN_API_WEATHER_KEY}

@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: mcp-server
+  ai:
+    mcp:
+      server:
+        protocol: STREAMABLE
+        streamable-http:
+          mcp-endpoint: /mcp
+
+dynamic:
+  tools:
+    - name: call_httpbin
+      description: Echo request parameters using Httpbin
+      method: GET
+      url: https://httpbin.org/get?query={query}
+    - name: call_getWeather
+      description: gets weather of the given city
+      method: GET
+      url: http://localhost:8081/api/v1/getWeather?city={city}
