@@ -11,6 +11,10 @@ The server uses **MCP Streamable HTTP** transport and exposes the MCP endpoint a
 - Config-based tool definitions with URL placeholders (for example `{query}`)
 - Generic outbound REST execution for configured/generated tools
 
+## Demo Image
+<img width="1907" height="970" alt="image" src="https://github.com/user-attachments/assets/4067fe14-be9a-4c6e-94c7-9fbbd4f49017" />
+
+
 ## Tech Stack
 
 - Java 17
